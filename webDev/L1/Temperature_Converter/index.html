@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="A simple and accurate temperature converter.">
+
+    <title>TempConvert | Temperature Converter</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <main class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <div class="logo-icon">🌡️</div>
+                <span>Temp<span class="highlight">Convert</span></span>
+            </div>
+
+            <span class="status">
+                <span class="status-dot"></span>
+                Online Converter
+            </span>
+        </header>
+
+        <!-- Main Section -->
+        <section class="converter">
+
+            <div class="heading">
+                <span class="tag">SMART TEMPERATURE TOOL</span>
+
+                <h1>
+                    Temperature
+                    <span class="gradient-text">Converter</span>
+                </h1>
+
+                <p>
+                    Convert temperatures between Celsius,
+                    Fahrenheit and Kelvin instantly.
+                </p>
+            </div>
+
+            <!-- Converter Card -->
+            <div class="converter-card">
+
+                <form id="converterForm" novalidate>
+
+                    <div class="input-section">
+
+                        <label for="temperature">
+                            Enter Temperature
+                        </label>
+
+                        <div class="input-wrapper">
+                            <input
+                                type="number"
+                                id="temperature"
+                                placeholder="Enter a value"
+                                step="any"
+                                required
+                            >
+
+                            <span class="input-symbol">°</span>
+                        </div>
+
+                        <label for="unit" class="unit-label">
+                            Select Input Unit
+                        </label>
+
+                        <select id="unit">
+                            <option value="celsius">Celsius (°C)</option>
+                            <option value="fahrenheit">
+                                Fahrenheit (°F)
+                            </option>
+                            <option value="kelvin">Kelvin (K)</option>
+                        </select>
+
+                    </div>
+
+                    <!-- Error Message -->
+                    <div id="errorMessage"
+                         class="error-message"
+                         role="alert"
+                         aria-live="polite">
+                    </div>
+
+                    <!-- Convert Button -->
+                    <button type="submit" class="convert-btn">
+                        <span>Convert Temperature</span>
+                        <span class="arrow">→</span>
+                    </button>
+
+                </form>
+
+                <!-- Results -->
+                <div class="results-section" id="resultsSection"
+                     aria-live="polite">
+
+                    <div class="result-heading">
+                        <div>
+                            <span class="result-tag">YOUR RESULTS</span>
+                            <h2>Converted Values</h2>
+                        </div>
+
+                        <span class="check-icon">✓</span>
+                    </div>
+
+                    <div class="results-grid">
+
+                        <div class="result-card celsius">
+                            <div class="result-top">
+                                <span class="unit-icon">🌡️</span>
+                                <span class="unit-name">CELSIUS</span>
+                            </div>
+
+                            <h3 id="celsiusResult">--</h3>
+                            <p>Degree Celsius (°C)</p>
+                        </div>
+
+                        <div class="result-card fahrenheit">
+                            <div class="result-top">
+                                <span class="unit-icon">🔥</span>
+                                <span class="unit-name">FAHRENHEIT</span>
+                            </div>
+
+                            <h3 id="fahrenheitResult">--</h3>
+                            <p>Degree Fahrenheit (°F)</p>
+                        </div>
+
+                        <div class="result-card kelvin">
+                            <div class="result-top">
+                                <span class="unit-icon">❄️</span>
+                                <span class="unit-name">KELVIN</span>
+                            </div>
+
+                            <h3 id="kelvinResult">--</h3>
+                            <p>Kelvin (K)</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Information -->
+            <div class="info-section">
+                <div class="info-icon">💡</div>
+
+                <div>
+                    <h3>Did you know?</h3>
+                    <p>
+                        Absolute zero is 0 Kelvin, equivalent to
+                        -273.15°C or -459.67°F. Temperatures
+                        below this limit are physically invalid.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>Made with <span>♥</span> using HTML, CSS & JavaScript</p>
+            <p>© 2026 TempConvert</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
